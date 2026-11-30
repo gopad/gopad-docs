@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.2.1](https://github.com/gopad/gopad-docs/compare/v2.2.0...v2.2.1) (2026-11-30)
+
+* **locks:** lock file maintenance ([#325](https://github.com/gopad/gopad-docs/issues/325)) ([c3ef70d](https://github.com/gopad/gopad-docs/commit/c3ef70d5c56619565c48a1a0996b244d8e072589))
+
+### Dependencies
+
+* **mise:** update dependency prek to v0.5.12 ([#324](https://github.com/gopad/gopad-docs/issues/324)) ([1ce4f31](https://github.com/gopad/gopad-docs/commit/1ce4f31b6a8c41bf0904bd94d4371e57233edbb4))
+* **patch:** update dependency postcss to v8.5.34 ([#326](https://github.com/gopad/gopad-docs/issues/326)) ([79b8465](https://github.com/gopad/gopad-docs/commit/79b8465ad81b2f9cbd2da3f174e8ff623ce58fee))
+
 ## [2.2.0](https://github.com/gopad/gopad-docs/compare/v2.1.5...v2.2.0) (2026-11-23)
 
 * **locks:** lock file maintenance ([#323](https://github.com/gopad/gopad-docs/issues/323)) ([29e260d](https://github.com/gopad/gopad-docs/commit/29e260d335fc4cd0e49ac4d7098312b456c6cd33))
