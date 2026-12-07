@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.2.2](https://github.com/gopad/gopad-docs/compare/v2.2.1...v2.2.2) (2026-12-07)
+
+* **locks:** lock file maintenance ([#331](https://github.com/gopad/gopad-docs/issues/331)) ([d6f7aa3](https://github.com/gopad/gopad-docs/commit/d6f7aa3294a193969c73d58759a1f9cb81747b56))
+
+### Dependencies
+
+* **mise:** update dependency hugo to v0.171.0 ([#327](https://github.com/gopad/gopad-docs/issues/327)) ([256f3a5](https://github.com/gopad/gopad-docs/commit/256f3a50e05b2e375cb1ba8a6a99e76c27122d5e))
+* **mise:** update dependency hugo to v0.171.1 ([#330](https://github.com/gopad/gopad-docs/issues/330)) ([eee181c](https://github.com/gopad/gopad-docs/commit/eee181ced52f5022d8ce8fd4f3e99fcdb32ab9f6))
+* **mise:** update dependency hugo to v0.171.2 ([#332](https://github.com/gopad/gopad-docs/issues/332)) ([564eebd](https://github.com/gopad/gopad-docs/commit/564eebd0ec3fab79666945c01ba91c300b2a1c3b))
+* **mise:** update dependency prek to v0.6.0 ([#329](https://github.com/gopad/gopad-docs/issues/329)) ([5acdddd](https://github.com/gopad/gopad-docs/commit/5acdddddb9289de76b7f6ec27af63706596a2610))
+* **patch:** update dependency autoprefixer to v10.7.1 ([#328](https://github.com/gopad/gopad-docs/issues/328)) ([9d99a95](https://github.com/gopad/gopad-docs/commit/9d99a950b9eaa462996f10940ea562e8435691a1))
+
 ## [2.2.1](https://github.com/gopad/gopad-docs/compare/v2.2.0...v2.2.1) (2026-11-30)
 
 * **locks:** lock file maintenance ([#325](https://github.com/gopad/gopad-docs/issues/325)) ([c3ef70d](https://github.com/gopad/gopad-docs/commit/c3ef70d5c56619565c48a1a0996b244d8e072589))
