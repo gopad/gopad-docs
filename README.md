@@ -2,7 +2,7 @@
 
 [![General Workflow](https://github.com/gopad/gopad-docs/actions/workflows/general.yml/badge.svg)](https://github.com/gopad/gopad-docs/actions/workflows/general.yml) [![Join the Matrix chat at https://matrix.to/#/#gopad:matrix.org](https://img.shields.io/badge/matrix-%23gopad%3Amatrix.org-7bc9a4.svg)](https://matrix.to/#/#gopad:matrix.org) [![Codacy Badge](https://app.codacy.com/project/badge/Grade/68c1b27d8d864ad8a2e10d60773988f3)](https://app.codacy.com/gh/gopad/gopad-docs/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade)
 
-Documentation for the Gopad  project including the related tools and clients,
+Documentation for the Gopad project including the related tools and clients,
 you can find this website at [gopad.eu][website].
 
 ## Hosting
@@ -24,12 +24,12 @@ mise install
 
 ## Development
 
-To generate the website and serve it on [localhost:1313](http://localhost:1313)
+To generate the website and serve it on [localhost:4321](http://localhost:4321)
 just execute this command and stop it with `Ctrl+C`:
 
 ```console
-npm install --ci
-hugo server
+npm ci
+npm run dev
 ```
 
 When you are done with your changes just create a pull request, after merging
@@ -76,7 +76,7 @@ fine it will also create automatically a new release at least once a week.
 
 ## Authors
 
--   [Thomas Boerger](https://github.com/tboerger)
+- [Thomas Boerger](https://github.com/tboerger)
 
 ## License
 
