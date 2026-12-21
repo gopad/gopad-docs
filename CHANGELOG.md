@@ -1,5 +1,25 @@
 # Changelog
 
+## [2.3.0](https://github.com/gopad/gopad-docs/compare/v2.2.2...v2.3.0) (2026-12-21)
+
+* automated release update [skip ci] ([d40b648](https://github.com/gopad/gopad-docs/commit/d40b6485ba23836baf0ca68746acba50e8a58152))
+* **locks:** lock file maintenance ([#338](https://github.com/gopad/gopad-docs/issues/338)) ([8a2ee01](https://github.com/gopad/gopad-docs/commit/8a2ee01cd8fc0b83512fc42773c0cb7af7406a28))
+
+### Features
+
+* replaced hugo with astro website ([ffd944c](https://github.com/gopad/gopad-docs/commit/ffd944c78b93edefc01ea697fc51e9407ff2536f))
+
+### Dependencies
+
+* **mise:** update dependency github:sass/dart-sass to v1.109.0 ([#335](https://github.com/gopad/gopad-docs/issues/335)) ([a212830](https://github.com/gopad/gopad-docs/commit/a21283037969f9d89382ad72650af1a97aa96fd6))
+* **mise:** update dependency hugo to v0.172.0 ([#334](https://github.com/gopad/gopad-docs/issues/334)) ([5ae740e](https://github.com/gopad/gopad-docs/commit/5ae740ee11ea23da7b1d9879272bdd47d8cd521d))
+* **mise:** update dependency hugo to v0.172.1 ([#336](https://github.com/gopad/gopad-docs/issues/336)) ([466e125](https://github.com/gopad/gopad-docs/commit/466e125195c449bead6866849cba636fadcd1ae9))
+* **mise:** update dependency hugo to v0.172.2 ([#337](https://github.com/gopad/gopad-docs/issues/337)) ([c64283a](https://github.com/gopad/gopad-docs/commit/c64283a5249abdfaf3d5b3b4929b030379205782))
+* **mise:** update dependency hugo to v0.172.3 ([#339](https://github.com/gopad/gopad-docs/issues/339)) ([560028d](https://github.com/gopad/gopad-docs/commit/560028ddfc160662e8e5b12a954d651965dcd044))
+* **mise:** update dependency prek to v0.6.1 ([627389c](https://github.com/gopad/gopad-docs/commit/627389cb709559f7471b54df440d001796bf3784))
+* **mise:** update dependency prek to v0.6.2 ([#343](https://github.com/gopad/gopad-docs/issues/343)) ([d08f771](https://github.com/gopad/gopad-docs/commit/d08f771d5c37ba676a956480862506ea14064937))
+* **patch:** update dependency postcss to v8.5.35 ([#340](https://github.com/gopad/gopad-docs/issues/340)) ([d535419](https://github.com/gopad/gopad-docs/commit/d535419375c2a5244f1bb9e082347b34f999ee90))
+
 ## [2.2.2](https://github.com/gopad/gopad-docs/compare/v2.2.1...v2.2.2) (2026-12-07)
 
 * **locks:** lock file maintenance ([#331](https://github.com/gopad/gopad-docs/issues/331)) ([d6f7aa3](https://github.com/gopad/gopad-docs/commit/d6f7aa3294a193969c73d58759a1f9cb81747b56))
