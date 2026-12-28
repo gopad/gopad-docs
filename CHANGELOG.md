@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.3.1](https://github.com/gopad/gopad-docs/compare/v2.3.0...v2.3.1) (2026-12-28)
+
+### Dependencies
+
+* **patch:** update dependency astro to v7.5.3 ([#344](https://github.com/gopad/gopad-docs/issues/344)) ([9db3ba8](https://github.com/gopad/gopad-docs/commit/9db3ba8e59d0e6291a51b9f3685daf2ce9cbe6e6))
+
 ## [2.3.0](https://github.com/gopad/gopad-docs/compare/v2.2.2...v2.3.0) (2026-12-21)
 
 * automated release update [skip ci] ([d40b648](https://github.com/gopad/gopad-docs/commit/d40b6485ba23836baf0ca68746acba50e8a58152))
